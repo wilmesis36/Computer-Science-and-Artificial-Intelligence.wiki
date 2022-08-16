@@ -12,6 +12,9 @@ Introduction: This space is created to students that have interest in field of D
 3. Normalization in BDMS. 
 [Normalization_to_database_V1.pdf](https://github.com/wilmesis36/Computer-Science-and-Artificial-Intelligence/files/9301046/Normalization_to_database_V1.pdf)
 
+3. Entity Relationship (ER) Diagram. 
+[Entity_Relationship_ER__Diagram_V1.pdf](https://github.com/wilmesis36/Computer-Science-and-Artificial-Intelligence/files/9355030/Entity_Relationship_ER__Diagram_V1.pdf)
+
 
 [Back to Computer Science and Artficial Intelillence](https://github.com/wilmesis36/Computer-Science-and-Artificial-Intelligence/)
 
