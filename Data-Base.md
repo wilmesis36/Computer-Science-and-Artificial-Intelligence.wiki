@@ -19,5 +19,3 @@ Introduction: This space is created to students that have interest in field of D
 [Back to Computer Science and Artficial Intelillence](https://github.com/wilmesis36/Computer-Science-and-Artificial-Intelligence/)
 
 
-![Sin título](https://user-images.githubusercontent.com/68479971/185759834-f0dfb747-841c-4c2b-89cd-3672a16c7bd4.png)
-
