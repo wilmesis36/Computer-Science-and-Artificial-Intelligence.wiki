@@ -15,7 +15,10 @@ Introduction: This space is created to students that have interest in field of D
 3. Entity Relationship (ER) Diagram. 
 [Entity_Relationship_ER__Diagram_V1.pdf](https://github.com/wilmesis36/Computer-Science-and-Artificial-Intelligence/files/9355030/Entity_Relationship_ER__Diagram_V1.pdf)
 
+4. Relational Algebra and Calculus. 
+[Presentation_algeba_calculo_Bases_de_Datos_V1_0.pdf](https://github.com/wilmesis36/Computer-Science-and-Artificial-Intelligence/files/9539282/Presentation_algeba_calculo_Bases_de_Datos_V1_0.pdf)
 
 [Back to Computer Science and Artficial Intelillence](https://github.com/wilmesis36/Computer-Science-and-Artificial-Intelligence/)
+
 
 
