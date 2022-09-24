@@ -12,10 +12,10 @@ Introduction: This space is created to students that have interest in field of D
 3. Normalization in BDMS. 
 [Normalization_to_database_V1.pdf](https://github.com/wilmesis36/Computer-Science-and-Artificial-Intelligence/files/9301046/Normalization_to_database_V1.pdf)
 
-3. Entity Relationship (ER) Diagram. 
+4. Entity Relationship (ER) Diagram. 
 [Entity_Relationship_ER__Diagram_V1.pdf](https://github.com/wilmesis36/Computer-Science-and-Artificial-Intelligence/files/9355030/Entity_Relationship_ER__Diagram_V1.pdf)
 
-4. Relational Algebra and Calculus. 
+5. Relational Algebra and Calculus. 
 [Presentation_algeba_calculo_Bases_de_Datos_V1_0.pdf](https://github.com/wilmesis36/Computer-Science-and-Artificial-Intelligence/files/9539282/Presentation_algeba_calculo_Bases_de_Datos_V1_0.pdf)
 
 5. DBMS
@@ -24,10 +24,10 @@ Introduction: This space is created to students that have interest in field of D
 6.Computional Architecture
 [Presentation_Computional_Arquitecture_v1.pdf](https://github.com/wilmesis36/Computer-Science-and-Artificial-Intelligence/files/9591689/Presentation_Computional_Arquitecture_v1.pdf)
 
-6.DDL and DML
+7.DDL and DML
 [Presentation_DDl_DML_V1.pdf](https://github.com/wilmesis36/Computer-Science-and-Artificial-Intelligence/files/9638470/Presentation_DDl_DML_V1.pdf)
 
-6.MySQL Workbrench Tutorial
+8.MySQL Workbrench Tutorial
 [Workbench_Tutorials_V1.pdf](https://github.com/wilmesis36/Computer-Science-and-Artificial-Intelligence/files/9638472/Workbench_Tutorials_V1.pdf)
 
 
