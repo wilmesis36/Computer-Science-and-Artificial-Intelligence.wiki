@@ -18,16 +18,16 @@ Introduction: This space is created to students that have interest in field of D
 5. Relational Algebra and Calculus. 
 [Presentation_algeba_calculo_Bases_de_Datos_V1_0.pdf](https://github.com/wilmesis36/Computer-Science-and-Artificial-Intelligence/files/9539282/Presentation_algeba_calculo_Bases_de_Datos_V1_0.pdf)
 
-5. DBMS
+6. DBMS
 [Presentation_DBMS_V1.pdf](https://github.com/wilmesis36/Computer-Science-and-Artificial-Intelligence/files/9591683/Presentation_DBMS_V1.pdf)
 
-6.Computional Architecture
+7.Computional Architecture
 [Presentation_Computional_Arquitecture_v1.pdf](https://github.com/wilmesis36/Computer-Science-and-Artificial-Intelligence/files/9591689/Presentation_Computional_Arquitecture_v1.pdf)
 
-7.DDL and DML
+8.DDL and DML
 [Presentation_DDl_DML_V1.pdf](https://github.com/wilmesis36/Computer-Science-and-Artificial-Intelligence/files/9638470/Presentation_DDl_DML_V1.pdf)
 
-8.MySQL Workbrench Tutorial
+9.MySQL Workbrench Tutorial
 [Workbench_Tutorials_V1.pdf](https://github.com/wilmesis36/Computer-Science-and-Artificial-Intelligence/files/9638472/Workbench_Tutorials_V1.pdf)
 
 
