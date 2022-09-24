@@ -24,6 +24,13 @@ Introduction: This space is created to students that have interest in field of D
 6.Computional Architecture
 [Presentation_Computional_Arquitecture_v1.pdf](https://github.com/wilmesis36/Computer-Science-and-Artificial-Intelligence/files/9591689/Presentation_Computional_Arquitecture_v1.pdf)
 
+6.DDL and DML
+[Presentation_DDl_DML_V1.pdf](https://github.com/wilmesis36/Computer-Science-and-Artificial-Intelligence/files/9638470/Presentation_DDl_DML_V1.pdf)
+
+6.MySQL Workbrench Tutorial
+[Workbench_Tutorials_V1.pdf](https://github.com/wilmesis36/Computer-Science-and-Artificial-Intelligence/files/9638472/Workbench_Tutorials_V1.pdf)
+
+
 
 [Back to Computer Science and Artficial Intelillence](https://github.com/wilmesis36/Computer-Science-and-Artificial-Intelligence/)
 
