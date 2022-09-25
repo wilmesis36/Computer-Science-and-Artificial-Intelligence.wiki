@@ -21,13 +21,13 @@ Introduction: This space is created to students that have interest in field of D
 6. DBMS
 [Presentation_DBMS_V1.pdf](https://github.com/wilmesis36/Computer-Science-and-Artificial-Intelligence/files/9591683/Presentation_DBMS_V1.pdf)
 
-7.Computional Architecture
+7. Computional Architecture
 [Presentation_Computional_Arquitecture_v1.pdf](https://github.com/wilmesis36/Computer-Science-and-Artificial-Intelligence/files/9591689/Presentation_Computional_Arquitecture_v1.pdf)
 
-8.DDL and DML
+8. DDL and DML
 [Presentation_DDl_DML_V1.pdf](https://github.com/wilmesis36/Computer-Science-and-Artificial-Intelligence/files/9638470/Presentation_DDl_DML_V1.pdf)
 
-9.MySQL Workbrench Tutorial
+9. MySQL Workbrench Tutorial
 [Workbench_Tutorials_V1.pdf](https://github.com/wilmesis36/Computer-Science-and-Artificial-Intelligence/files/9638472/Workbench_Tutorials_V1.pdf)
 
 
