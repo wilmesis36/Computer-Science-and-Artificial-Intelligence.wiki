@@ -30,6 +30,8 @@ Introduction: This space is created to students that have interest in field of D
 9. MySQL Workbrench Tutorial
 [Workbench_Tutorials_V1.pdf](https://github.com/wilmesis36/Computer-Science-and-Artificial-Intelligence/files/9638472/Workbench_Tutorials_V1.pdf)
 
+9. NoSQL
+[NoSQL_DataBase_V1.pdf](https://github.com/wilmesis36/Computer-Science-and-Artificial-Intelligence/files/9893694/NoSQL_DataBase_V1.pdf)
 
 
 [Back to Computer Science and Artficial Intelillence](https://github.com/wilmesis36/Computer-Science-and-Artificial-Intelligence/)
