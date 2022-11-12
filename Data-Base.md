@@ -36,6 +36,10 @@ Introduction: This space is created to students that have interest in field of D
 9. MongoDB Atlas
 [Create_Database_MongoDBAtlas_V1.pdf](https://github.com/wilmesis36/Computer-Science-and-Artificial-Intelligence/files/9943494/Create_Database_MongoDBAtlas_V1.pdf)
 
+9. ETL Process
+[Presentation_Process_ETL_V1.pdf](https://github.com/wilmesis36/Computer-Science-and-Artificial-Intelligence/files/9994885/Presentation_Process_ETL_V1.pdf)
+
+
 [Back to Computer Science and Artficial Intelillence](https://github.com/wilmesis36/Computer-Science-and-Artificial-Intelligence/)
 
 
